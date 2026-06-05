@@ -1,0 +1,71 @@
+.body{
+    margin: 0;
+    background-color: purple;
+    font-family: Arial,sans-serif;
+}
+.hello{
+    background-color: blue;
+   padding: 60px;
+   height: 100%;
+}
+.go{
+background-color: rgb(43, 0, 255);
+width: 1%;
+height: 520px;
+float: left;
+}
+
+.bag{
+    background-color: rgb(0, 251, 0);
+    width: 1%;
+    height: 520px;
+    float: left;
+}
+.good{
+    width: 50.9%;
+    background-color: rgb(0, 0, 0);
+    padding: 3px;
+    height: 0.1px;
+}
+          .centerblue{
+        background-color: blue;
+        height: 500px;
+        width: 10%;
+        float: left;
+    }
+    .ice{
+       width: 50%;
+    height: 50px;
+    background-color: red;
+    color: white;
+    text-align: center;
+    padding: 10px;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    }
+    .up{
+        background-color: green;
+        color: white;
+        float: left;
+        height: 445px;
+        width: 15%;
+        font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    }
+    .text{
+      background-color: yellow;  
+      color: rgb(67, 63, 63);
+      width: 20%;
+      height: 445px;
+      text-align: center;
+      float: left;
+    }
+    .pu{
+      background-color: rgb(172, 0, 129);
+        color: white;
+        float: left;
+        height: 445px;
+        width: 14.3%;
+        font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    }
+
+
+  
